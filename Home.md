@@ -1,0 +1,1 @@
+I am trying to create something that is going to make me money and I am selling product from amazon as an affiliate marketer about  [electric griddles review](http://www.electricgriddlesreview.com/)and I need to make good site for that.
